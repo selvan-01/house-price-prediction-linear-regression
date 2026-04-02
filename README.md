@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="thumbnail32.png" width="800">
+</p>
+
+---
+
 # 🏡 House Price Prediction using Linear Regression
 
 > 🚀 Predict house prices based on land area using Machine Learning (Linear Regression)
@@ -118,12 +124,18 @@ Contributions are welcome. Feel free to fork this repository and improve it.
 
 ---
 
+## 🔗 Links
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/senthamil45)
+- 🌍 [Portfolio](https://senthamill.vercel.app/)
+- 💻 [GitHub](https://github.com/selvan-01/house-price-prediction-linear-regression.git)
+
+---
+
 ## ⭐ Support
 
 If you like this project, give it a star on GitHub.
 
 ---
-
-
 
 > 💻 Built with passion for AI & Machine Learning
